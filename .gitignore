@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+models/
+
+# Index data (auto-generated, can be large)
+index_data/
+InsightDoc/index_data/
+
+# PDF data (personal/sensitive documents)
+InsightDoc/data/pdfs/
